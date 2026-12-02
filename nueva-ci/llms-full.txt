@@ -61,7 +61,7 @@ Queremos organizar un taller de trencadís, la técnica de mosaico con azulejo r
 
 Todavía no tiene fecha ni profesional. Apúntate a Avísame y te escribimos cuando haya fechas.
 
-- Precio: desde 40 €
+- Precio: Desde 40 €
 - Duración: 2 h 30 min
 - Grupo: Hasta 10 personas
 
@@ -79,7 +79,7 @@ Queremos organizar sesiones de pintar y vino: cada persona pinta su propio lienz
 
 Todavía no tiene fecha ni profesional. Apúntate a Avísame y te escribimos cuando haya fechas.
 
-- Precio: desde 35 €
+- Precio: Desde 35 €
 - Duración: 2 h 30 min
 - Grupo: Hasta 16 personas
 
@@ -113,7 +113,7 @@ Queremos organizar un taller de iniciación a la cerámica: amasar y centrar el 
 
 Todavía no tiene fecha ni profesional. Apúntate a Avísame y te escribimos cuando haya fechas.
 
-- Precio: desde 45 €
+- Precio: Desde 45 €
 - Duración: 2 h
 - Grupo: Hasta 8 personas
 
@@ -150,7 +150,7 @@ No necesitas experiencia ni herramientas: ponemos el banco, el soporte y la herr
 
 - Para quién: Cualquiera que tenga bici, sin experiencia
 - Qué traer: Tu propia bici (y una cámara de repuesto, si la tienes)
-- Precio: desde 30 €
+- Precio: Desde 30 €
 - Duración: 2 h
 - Grupo: Hasta 6 personas
 
@@ -536,7 +536,7 @@ We want to run a trencadís workshop, the broken-tile mosaic technique so typica
 
 There is no date or teacher yet. Sign up to Notify me and we will write when there are dates.
 
-- Price: from €40
+- Price: From €40
 - Duration: 2 h 30 min
 - Group: Up to 10 people
 
@@ -554,7 +554,7 @@ We want to run paint and wine sessions: everyone paints their own canvas while s
 
 There is no date or teacher yet. Sign up to Notify me and we will write when there are dates.
 
-- Price: from €35
+- Price: From €35
 - Duration: 2 h 30 min
 - Group: Up to 16 people
 
@@ -588,7 +588,7 @@ We want to run a ceramics taster: wedge and centre the clay, try the wheel and h
 
 There is no date or teacher yet. Sign up to Notify me and we will write when there are dates.
 
-- Price: from €45
+- Price: From €45
 - Duration: 2 h
 - Group: Up to 8 people
 
@@ -625,7 +625,7 @@ No experience or tools needed: we provide the bench, the stand and the tools, an
 
 - Who it is for: Anyone with a bike, no experience needed
 - What to bring: Your own bike (and a spare inner tube, if you have one)
-- Price: from €30
+- Price: From €30
 - Duration: 2 h
 - Group: Up to 6 people
 
