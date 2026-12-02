@@ -6,11 +6,11 @@ URL: https://manuel3003.github.io/taller-benac-preview/nueva-ci/
 
 Taller Benac es un espacio en Valencia, en Camins al Grau, para hacer cosas con las manos y pasarlo bien mientras tanto. Ya puedes reservar mosaico, pintar y vino, cerámica y mecánica de bicis, donde vienes con tu propia bici y aprendes a arreglarla. Muy pronto abriremos carpintería, grabado láser, cuchillería y cuero.
 
-Si ya sabes lo que quieres hacer, alquila una de nuestras cinco mesas de trabajo con herramientas, de día, de 10:00 a 17:00: para arreglar tu bici, hacerte un cuchillo o construir tu propio proyecto. Ven solo, en pareja o con amigos: tú pones las ganas; nosotros, el espacio, la herramienta y a alguien que sabe.
+Si ya tienes un proyecto, cuéntanoslo: tenemos mesas de trabajo con herramientas para hacerlo aquí. Ven solo, en pareja o con amigos: tú pones las ganas; nosotros, el espacio, la herramienta y a alguien que sabe.
 
 ### Datos clave
 
-- Qué es: Un taller abierto en Valencia: talleres guiados para aprender con las manos y mesas de trabajo con herramientas que se alquilan por horas.
+- Qué es: Un taller abierto en Valencia: talleres guiados para aprender con las manos y mesas de trabajo con herramientas para tu propio proyecto.
 - Para quién: Para cualquiera, sin experiencia: gente DIY, profesionales, grupos y empresas.
 - Idiomas: Español e inglés.
 - Cómo reservar: Online en esta web. Los talleres que aún no tienen fecha, con el botón Avísame.
@@ -33,8 +33,8 @@ No. Los talleres están pensados para empezar de cero, con alguien que sabe a tu
 **¿Puedo traer mi propia bici?**
 Sí, es la idea del taller de mecánica de bicis: vienes con tu bici y aprendes a arreglarla tú.
 
-**¿Cuánto cuesta alquilar una mesa de trabajo?**
-10 € la hora para una persona y 2 € más por cada persona extra, hasta 6 personas por mesa (20 € la hora). Se alquila de día, de 10:00 a 17:00, también mientras hay un taller en marcha, y tenemos cinco mesas.
+**¿Puedo trabajar en mi propio proyecto?**
+Sí. Tenemos mesas de trabajo con herramientas, por proyecto y previa solicitud. [Cuéntanos tu proyecto](/mesa-de-trabajo).
 
 **¿Qué pasa con los talleres que aún no tienen fecha?**
 Pulsa Avísame en su tarjeta y te escribimos cuando haya fecha. Cuando hay bastante gente interesada, organizamos la primera sesión.
@@ -43,7 +43,10 @@ Pulsa Avísame en su tarjeta y te escribimos cuando haya fecha. Cuando hay basta
 Montamos sesiones privadas de las actividades que ya tienen fechas. Pide presupuesto en la página de Grupos.
 
 **¿Dónde estáis?**
-En Valencia, en el barrio de Camins al Grau. Abrimos a las 10:00; los talleres, por la tarde y los fines de semana. Tienes la dirección, el horario y cómo llegar al final de la página.
+En Valencia, en el barrio de Camins al Grau. Abrimos a las 10:00; los talleres, de viernes a domingo. Tienes la dirección, el horario y cómo llegar al final de la página.
+
+**¿Hacéis carpintería a medida?**
+Sí, en nuestra web de carpintería: pérgolas, terrazas, porches y más trabajos en madera. [Ver carpintería a medida](/carpinteria-a-medida).
 
 ## Actividades
 
@@ -175,7 +178,7 @@ No. Ponemos el soporte y la herramienta y empezamos desde cero.
 Las piezas de recambio (cámaras, cables, pastillas de freno) no están incluidas. Si sabes qué le pasa, tráelas; si no, te decimos cuál comprar.
 
 **¿Puedo seguir con mi bici otro día?**
-Sí: alquila una mesa de trabajo por horas y sigue a tu ritmo, con la herramienta a mano.
+Sí: cuéntanos qué te queda por hacer y vemos si encaja en una mesa de trabajo, con la herramienta a mano.
 
 ### Taller de carpintería en Valencia
 
@@ -186,13 +189,24 @@ Hacer tu propia pieza de madera con herramienta de verdad. Muy pronto: apúntate
 
 Queremos organizar un taller de carpintería: una charla de seguridad, el manejo de cada herramienta y tu propia pieza de madera, de la tabla al acabado: medir, marcar, cortar, ensamblar y lijar.
 
-Todavía no tiene fecha ni profesional. Apúntate a Avísame y te escribimos cuando haya fechas.
+Todavía no tiene fecha. Apúntate a Avísame y te escribimos cuando haya fechas.
 
 **¿Cuándo empieza?**
 Aún no tiene fecha. Apúntate a Avísame y te escribimos en cuanto la haya.
 
 **¿Cuánto cuesta?**
 El precio, la duración y las plazas los publicamos junto con las fechas.
+
+### Talleres para niños en Valencia
+
+URL: https://manuel3003.github.io/taller-benac-preview/nueva-ci/talleres-para-ninos/
+Estado: Próximamente: apúntate a Avísame
+
+Una sesión a la semana para aprender a hacer cosas con las manos: barro, pintura, madera. Muy pronto: apúntate y te avisamos cuando haya fechas.
+
+Queremos abrir talleres semanales para niños: una sesión de dos horas por la tarde, entre semana, en grupos pequeños. Cada semana, un oficio distinto: barro, pintura, madera.
+
+Todavía no tienen fecha. Apúntate a Avísame y te escribimos cuando las haya.
 
 ### Taller de grabado láser en Valencia
 
@@ -239,21 +253,20 @@ Todavía no tiene fecha ni profesional. Apúntate a Avísame y te escribimos cua
 **¿Cuándo empieza?**
 Aún no tiene fecha. Apúntate a Avísame y te escribimos en cuanto la haya.
 
-## Alquiler de mesa de trabajo en Valencia (makerspace)
+## Mesa de trabajo para tu proyecto en Valencia (makerspace)
 
 URL: https://manuel3003.github.io/taller-benac-preview/nueva-ci/mesa-de-trabajo/
 
-Una mesa con herramientas para hasta 6 personas. Para gente DIY y profesionales: arregla tu bici, hazte un cuchillo o construye lo tuyo.
+Una mesa con herramientas para tu proyecto, durante los días o semanas que necesites. Cuéntanos qué quieres hacer y vemos si encaja.
 
-- Precio: 10 € / 1 hora (1 persona) - 20 € / 1 hora (6 personas)
 - Mesas: Tenemos 5 mesas
-- Horario: Alquiler de día 10:00-17:00
-- Para quién: Gente DIY y profesionales, de 1 a 6 personas por mesa. No es una clase: trabajas a tu ritmo.
+- Horario: De día 10:00-17:00
+- Para quién: Artistas, artesanos y gente con un proyecto concreto. No es una clase: trabajas a tu ritmo.
 - Incluye: Taladro a batería, Taladro de columna, Sierra de calar, Lijadora orbital, Herramienta de mano y Espacio de trabajo
 
 ### Qué puedes hacer en tu mesa
 
-Una mesa es tu banco de trabajo durante las horas que reservas: herramienta eléctrica y de mano, sitio para hasta 6 personas y alguien del equipo cerca por si te atascas. Tú traes el proyecto y los materiales. Algunas ideas:
+Una mesa es tu banco de trabajo mientras dura tu proyecto: herramienta eléctrica y de mano y alguien del equipo cerca por si te atascas. Tú traes el proyecto y los materiales. Algunas ideas:
 
 - Arreglar tu bici: Cambia una cámara, ajusta frenos y cambios o engrasa la cadena, con la herramienta a mano.
 - Hacerte un cuchillo: Lija, pule y monta el mango de tu cuchillo, o afila los que ya tienes.
@@ -262,10 +275,10 @@ Una mesa es tu banco de trabajo durante las horas que reservas: herramienta elé
 
 ### Cómo funciona
 
-1. Elige fecha y hora
-2. Dinos cuántos sois
-3. Trae tu proyecto
-4. Usa tu mesa y las herramientas
+1. Cuéntanos tu proyecto
+2. Vemos si encaja y acordamos fechas
+3. Trae tus materiales
+4. Trabaja en tu mesa
 
 ### Normas de la mesa
 
@@ -283,17 +296,17 @@ Si nunca has usado una herramienta, dínoslo al reservar y te ayudamos a empezar
 
 ### Preguntas frecuentes
 
-**¿Cuándo se puede alquilar una mesa?**
-De día, de 10:00 a 17:00, también mientras hay un taller en marcha. Tenemos cinco mesas: reserva con antelación si venís en grupo.
+**¿Se puede alquilar una mesa por horas?**
+No. Trabajamos por proyecto: nos cuentas qué quieres hacer y cuánto tiempo necesitas, y acordamos los días.
 
 **¿Puedo dejar mi proyecto a medias?**
-Pregúntanos al reservar: depende del sitio que haya en el taller.
+Lo hablamos al acordar tu proyecto: depende del sitio que haya en el taller.
 
 **¿Hay alguien para ayudarme?**
 Siempre hay alguien del equipo en el espacio. No es una clase, pero te echamos una mano si te atascas.
 
 **Soy profesional, ¿puedo venir a menudo?**
-Claro. Si necesitas la mesa con frecuencia, escríbenos y hablamos de horas sueltas o bonos.
+Claro. Cuéntanos tu proyecto y cuánto tiempo necesitas, y lo hablamos.
 
 ## Alquiler de bicis en Valencia
 
@@ -431,7 +444,7 @@ Estanterías de madera a medida para casas y locales.
 
 Una estantería a medida aprovecha el hueco exacto: de pared a pared, bajo una escalera o alrededor de una puerta. La hacemos en madera, en el tamaño y el acabado que necesites.
 
-Tu solicitud la atiende el equipo de carpintería que hace estos trabajos. Le pasamos tus datos solo para preparar tu presupuesto.
+Tu solicitud la recibe el equipo de carpintería que construirá tu proyecto. Usamos tus datos solo para preparar tu presupuesto.
 
 ## Imparte tu taller en Valencia
 
@@ -468,11 +481,11 @@ URL: https://manuel3003.github.io/taller-benac-preview/nueva-ci/en/
 
 Taller Benac is a space in Valencia, in Camins al Grau, to make things with your hands and have fun doing it. You can book mosaic, paint and wine, ceramics and bike mechanics, where you bring your own bike and learn to fix it. Very soon we will open woodworking, laser engraving, knife making and leather.
 
-If you already know what you want to make, rent one of our five workbenches with tools, in the daytime from 10:00 to 17:00: to fix your bike, make a knife or build your own project. Come alone, as a couple or with friends: you bring the curiosity; we bring the space, the tools and someone who knows.
+If you already have a project, tell us about it: we have workbenches with tools to make it here. Come alone, as a couple or with friends: you bring the curiosity; we bring the space, the tools and someone who knows.
 
 ### Key facts
 
-- What it is: An open workshop in Valencia: guided workshops to learn with your hands, and workbenches with tools to rent by the hour.
+- What it is: An open workshop in Valencia: guided workshops to learn with your hands, and workbenches with tools for your own project.
 - Who it is for: For anyone, no experience needed: DIY people, pros, groups and companies.
 - Languages: Spanish and English.
 - How to book: Online on this site. Workshops without dates yet: with the Notify me button.
@@ -495,8 +508,8 @@ No. The workshops are designed for beginners, with someone who knows by your sid
 **Can I bring my own bike?**
 Yes, that is the idea of the bike mechanics workshop: you bring your bike and learn to fix it yourself.
 
-**How much does it cost to rent a workbench?**
-€10 an hour for one person and €2 more for each extra person, up to 6 people per workbench (€20 an hour). It is hired in the daytime, from 10:00 to 17:00, also while a workshop is on, and we have five workbenches.
+**Can I work on my own project?**
+Yes. We have workbenches with tools, per project and on request. [Tell us about your project](/mesa-de-trabajo).
 
 **What about the workshops without dates yet?**
 Tap Notify me on their card and we will write when there is a date. Once enough people are interested, we run the first session.
@@ -505,7 +518,10 @@ Tap Notify me on their card and we will write when there is a date. Once enough 
 We run private sessions of the activities that already have dates. Ask for a quote on the Groups page.
 
 **Where are you?**
-In Valencia, in the Camins al Grau neighbourhood. We open at 10:00; workshops run in the afternoons and at weekends. The address, opening hours and directions are at the bottom of the page.
+In Valencia, in the Camins al Grau neighbourhood. We open at 10:00; workshops run from Friday to Sunday. The address, opening hours and directions are at the bottom of the page.
+
+**Do you do custom carpentry?**
+Yes, on our carpentry site: pergolas, terraces, porches and more work in wood. [See custom carpentry](/carpinteria-a-medida).
 
 ## Activities
 
@@ -637,7 +653,7 @@ No. We provide the stand and the tools and start from scratch.
 Spare parts (inner tubes, cables, brake pads) are not included. If you know what is wrong, bring them; if not, we tell you which one to buy.
 
 **Can I keep working on my bike another day?**
-Yes: rent a workbench by the hour and carry on at your own pace, with the tools at hand.
+Yes: tell us what is left to do and we will see if it fits at a workbench, with the tools at hand.
 
 ### Woodworking workshop in Valencia
 
@@ -648,13 +664,24 @@ Make your own wooden piece with real tools. Coming soon: sign up and we will let
 
 We want to run a woodworking workshop: a safety talk, how to handle each tool and your own wooden piece, from plank to finish: measure, mark, cut, join and sand.
 
-There is no date or teacher yet. Sign up to Notify me and we will write when there are dates.
+There is no date yet. Sign up to Notify me and we will write when there are dates.
 
 **When does it start?**
 There is no date yet. Sign up to Notify me and we will write as soon as there is one.
 
 **How much does it cost?**
 We publish the price, length and group size together with the dates.
+
+### Kids' workshops in Valencia
+
+URL: https://manuel3003.github.io/taller-benac-preview/nueva-ci/en/talleres-para-ninos/
+Status: Coming soon: tap Notify me
+
+One session a week to learn to make things by hand: clay, paint, wood. Coming soon: sign up and we will tell you when there are dates.
+
+We want to open weekly workshops for children: one two-hour session on a weekday afternoon, in small groups. A different craft each week: clay, paint, wood.
+
+There are no dates yet. Sign up to Notify me and we will write when there are.
 
 ### Laser engraving workshop in Valencia
 
@@ -701,21 +728,20 @@ There is no date or teacher yet. Sign up to Notify me and we will write when the
 **When does it start?**
 There is no date yet. Sign up to Notify me and we will write as soon as there is one.
 
-## Workbench rental in Valencia (makerspace)
+## A workbench for your project in Valencia (makerspace)
 
 URL: https://manuel3003.github.io/taller-benac-preview/nueva-ci/en/mesa-de-trabajo/
 
-A bench with tools for up to 6 people. For DIY people and pros: fix your bike, make a knife or build your own thing.
+A bench with tools for your project, for the days or weeks you need. Tell us what you want to make and we will see if it fits.
 
-- Price: €10 / 1 hour (1 person) - €20 / 1 hour (6 people)
 - Workbenches: We have 5 workbenches
-- Hours: Daytime hire 10:00-17:00
-- Who it is for: DIY people and pros, 1 to 6 people per workbench. It is not a class: you work at your own pace.
+- Hours: Daytime 10:00-17:00
+- Who it is for: Artists, makers and people with a specific project. It is not a class: you work at your own pace.
 - Included: Cordless drill, Drill press, Jigsaw, Orbital sander, Hand tools and Work space
 
 ### What you can do at your workbench
 
-A workbench is your own bench for the hours you book: power and hand tools, room for up to 6 people and someone from the team nearby if you get stuck. You bring the project and the materials. Some ideas:
+A workbench is your own bench for as long as your project lasts: power and hand tools and someone from the team nearby if you get stuck. You bring the project and the materials. Some ideas:
 
 - Fix your bike: Change an inner tube, adjust brakes and gears or lube the chain, with the tools at hand.
 - Make a knife: Sand, polish and fit the handle of your knife, or sharpen the ones you have.
@@ -724,10 +750,10 @@ A workbench is your own bench for the hours you book: power and hand tools, room
 
 ### How it works
 
-1. Choose a date and time
-2. Tell us your group size
-3. Bring your project
-4. Use your bench and tools
+1. Tell us about your project
+2. We see if it fits and agree on dates
+3. Bring your materials
+4. Work at your bench
 
 ### Workbench rules
 
@@ -745,17 +771,17 @@ If you have never used a tool, tell us when you book and we will help you get st
 
 ### Frequently asked questions
 
-**When can I rent a workbench?**
-In the daytime, from 10:00 to 17:00, also while a workshop is on. We have five workbenches: book ahead if you come as a group.
+**Can I rent a workbench by the hour?**
+No. We work per project: you tell us what you want to make and how long you need, and we agree on the days.
 
 **Can I leave my project half-finished?**
-Ask us when you book: it depends on the space left in the workshop.
+We talk about it when we agree on your project: it depends on the space left in the workshop.
 
 **Is there someone to help me?**
 There is always someone from the team around. It is not a class, but we help if you get stuck.
 
 **I am a pro, can I come often?**
-Of course. If you need the bench regularly, write to us and we will talk about hour packs.
+Of course. Tell us about your project and how long you need, and we will talk.
 
 ## Bike rental in Valencia
 
@@ -893,7 +919,7 @@ Timber shelving made to measure for homes and venues.
 
 Made-to-measure shelving uses the exact gap: wall to wall, under a staircase or around a door. We build it in wood, in the size and finish you need.
 
-Your request is handled by the carpentry team that builds these jobs. We pass them your details only to prepare your quote.
+Your request goes to the carpentry team that will build your project. We use your details only to prepare your quote.
 
 ## Teach your workshop in Valencia
 
