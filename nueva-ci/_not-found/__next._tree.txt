@@ -1,3 +1,3 @@
-:HL["/taller-benac-preview/nueva-ci/_next/static/chunks/3v_1h0c8-ur8p.css","style"]
+:HL["/taller-benac-preview/nueva-ci/_next/static/chunks/0ips6rx0c93gx.css","style"]
 :HL["/taller-benac-preview/nueva-ci/_next/static/chunks/29pski_mxfa8q.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"/_not-found","param":null,"prefetchHints":4160,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"IyDPUfsCIYuwPV6D3Cxio"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"/_not-found","param":null,"prefetchHints":4160,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"jFObHS4l_il43KAbi4QKf"}
