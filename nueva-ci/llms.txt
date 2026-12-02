@@ -30,11 +30,11 @@ Taller Benac (Taller Bénac). Taller Benac es un espacio en Valencia, en Camins 
 
 ## Carpintería a medida
 
-- [Carpintería a medida en Valencia](https://manuel3003.github.io/taller-benac-preview/nueva-ci/carpinteria-a-medida/): Pérgolas, porches, vallas, tarimas, casetas y más trabajos en madera, hechos a medida para tu casa, tu terraza o tu jardín. Cuéntanos qué necesitas y te preparamos un presupuesto. Trabajamos en: Península ibérica y Francia.
-  - [Porches](https://manuel3003.github.io/taller-benac-preview/nueva-ci/carpinteria-a-medida/porches/): Porches de madera a medida para la entrada, la terraza o el jardín, con cubierta de teja o de madera.
+- [Carpintería a medida en Valencia](https://manuel3003.github.io/taller-benac-preview/nueva-ci/carpinteria-a-medida/): Pérgolas, terrazas y porches de madera, y más trabajos hechos a medida para tu casa o tu jardín. Cuéntanos tu proyecto y te preparamos un presupuesto. Trabajamos en: Península ibérica y Francia.
   - [Pérgolas](https://manuel3003.github.io/taller-benac-preview/nueva-ci/carpinteria-a-medida/pergolas/): Pérgolas y cenadores de madera a medida para terrazas, patios y jardines.
-  - [Vallas](https://manuel3003.github.io/taller-benac-preview/nueva-ci/carpinteria-a-medida/vallas/): Vallas y cerramientos de madera a medida para jardines, piscinas y parcelas.
+  - [Porches](https://manuel3003.github.io/taller-benac-preview/nueva-ci/carpinteria-a-medida/porches/): Porches de madera a medida para la entrada, la terraza o el jardín, con cubierta de teja o de madera.
   - [Tarimas](https://manuel3003.github.io/taller-benac-preview/nueva-ci/carpinteria-a-medida/tarimas/): Tarimas de madera para terrazas, patios y jardines, hechas a medida.
+  - [Vallas](https://manuel3003.github.io/taller-benac-preview/nueva-ci/carpinteria-a-medida/vallas/): Vallas y cerramientos de madera a medida para jardines, piscinas y parcelas.
   - [Casetas](https://manuel3003.github.io/taller-benac-preview/nueva-ci/carpinteria-a-medida/casetas/): Casetas de madera para el jardín, hechas a medida.
   - [Trasteros](https://manuel3003.github.io/taller-benac-preview/nueva-ci/carpinteria-a-medida/trasteros/): Trasteros y armarios de exterior de madera, a medida para terrazas, patios y jardines.
   - [Estructuras de madera](https://manuel3003.github.io/taller-benac-preview/nueva-ci/carpinteria-a-medida/estructuras-de-madera/): Estructuras de madera a medida: vigas, cubiertas, revestimientos y construcciones para casas, jardines y espacios públicos.
@@ -77,11 +77,11 @@ Taller Benac (Taller Bénac). Taller Benac es un espacio en Valencia, en Camins 
   - Who it is for: DIY people and pros, 1 to 6 people per workbench. It is not a class: you work at your own pace.
   - Included: Cordless drill, Drill press, Jigsaw, Orbital sander, Hand tools and Work space
 - [Bike rental in Valencia](https://manuel3003.github.io/taller-benac-preview/nueva-ci/en/alquiler-de-bicis/): Bikes to get out and explore Valencia from the workshop in Camins al Grau. We are getting the service ready: the type of bike, rental length, price and terms will be published here before bookings open.
-- [Custom carpentry in Valencia](https://manuel3003.github.io/taller-benac-preview/nueva-ci/en/carpinteria-a-medida/): Pergolas, porches, fences, decking, garden sheds and more work in wood, made to measure for your home, terrace or garden. Tell us what you need and we will prepare a quote. We work in: Iberian Peninsula and France.
-  - [Porches](https://manuel3003.github.io/taller-benac-preview/nueva-ci/en/carpinteria-a-medida/porches/): Timber porches made to measure for your entrance, terrace or garden, with a tiled or timber roof.
+- [Custom carpentry in Valencia](https://manuel3003.github.io/taller-benac-preview/nueva-ci/en/carpinteria-a-medida/): Timber pergolas, terraces and porches, and more work made to measure for your home or garden. Tell us about your project and we will prepare a quote. We work in: Iberian Peninsula and France.
   - [Pergolas](https://manuel3003.github.io/taller-benac-preview/nueva-ci/en/carpinteria-a-medida/pergolas/): Timber pergolas and gazebos made to measure for terraces, patios and gardens.
-  - [Fences](https://manuel3003.github.io/taller-benac-preview/nueva-ci/en/carpinteria-a-medida/vallas/): Timber fences and enclosures made to measure for gardens, pools and plots.
+  - [Porches](https://manuel3003.github.io/taller-benac-preview/nueva-ci/en/carpinteria-a-medida/porches/): Timber porches made to measure for your entrance, terrace or garden, with a tiled or timber roof.
   - [Decking](https://manuel3003.github.io/taller-benac-preview/nueva-ci/en/carpinteria-a-medida/tarimas/): Timber decking for terraces, patios and gardens, made to measure.
+  - [Fences](https://manuel3003.github.io/taller-benac-preview/nueva-ci/en/carpinteria-a-medida/vallas/): Timber fences and enclosures made to measure for gardens, pools and plots.
   - [Garden sheds](https://manuel3003.github.io/taller-benac-preview/nueva-ci/en/carpinteria-a-medida/casetas/): Timber sheds for the garden, made to measure.
   - [Storage sheds](https://manuel3003.github.io/taller-benac-preview/nueva-ci/en/carpinteria-a-medida/trasteros/): Timber storage sheds and outdoor cupboards, made to measure for terraces, patios and gardens.
   - [Timber structures](https://manuel3003.github.io/taller-benac-preview/nueva-ci/en/carpinteria-a-medida/estructuras-de-madera/): Timber structures made to measure: beams, roofs, cladding and builds for homes, gardens and public spaces.

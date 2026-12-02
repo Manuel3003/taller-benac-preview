@@ -310,21 +310,7 @@ Bicis para salir a recorrer Valencia desde el taller, en Camins al Grau. Estamos
 
 URL: https://manuel3003.github.io/taller-benac-preview/nueva-ci/carpinteria-a-medida/
 
-Pérgolas, porches, vallas, tarimas, casetas y más trabajos en madera, hechos a medida para tu casa, tu terraza o tu jardín. Cuéntanos qué necesitas y te preparamos un presupuesto.
-
-### Porches de madera a medida en Valencia
-
-URL: https://manuel3003.github.io/taller-benac-preview/nueva-ci/carpinteria-a-medida/porches/
-
-Porches de madera a medida para la entrada, la terraza o el jardín, con cubierta de teja o de madera.
-
-Un porche da sombra, protege de la lluvia y amplía la casa hacia fuera. Los hacemos a medida, adosados a la fachada o sobre una terraza: con cubierta de teja o de madera, con la estructura a la vista y en el acabado que encaje con tu casa.
-
-En las fotos puedes ver porches terminados en casas, terrazas y áticos. Cuéntanos dónde lo quieres y qué medidas tiene el espacio, y te preparamos un presupuesto.
-
-- A medida del espacio: entrada, terraza, ático o jardín
-- Cubierta de teja o de madera
-- Madera vista, barnizada o pintada
+Pérgolas, terrazas y porches de madera, y más trabajos hechos a medida para tu casa o tu jardín. Cuéntanos tu proyecto y te preparamos un presupuesto.
 
 ### Pérgolas de madera a medida en Valencia
 
@@ -340,19 +326,19 @@ En las fotos hay pérgolas en terrazas y patios, cenadores de jardín y una pér
 - Cenadores con tejado de teja o de tégola
 - Para terrazas, patios, jardines y espacios públicos
 
-### Vallas de madera a medida en Valencia
+### Porches de madera a medida en Valencia
 
-URL: https://manuel3003.github.io/taller-benac-preview/nueva-ci/carpinteria-a-medida/vallas/
+URL: https://manuel3003.github.io/taller-benac-preview/nueva-ci/carpinteria-a-medida/porches/
 
-Vallas y cerramientos de madera a medida para jardines, piscinas y parcelas.
+Porches de madera a medida para la entrada, la terraza o el jardín, con cubierta de teja o de madera.
 
-Una valla de madera da intimidad y delimita el jardín sin levantar un muro. Las hacemos a medida, de tablas verticales o de lamas horizontales, a la altura que necesites.
+Un porche da sombra, protege de la lluvia y amplía la casa hacia fuera. Los hacemos a medida, adosados a la fachada o sobre una terraza: con cubierta de teja o de madera, con la estructura a la vista y en el acabado que encaje con tu casa.
 
-En las fotos puedes ver vallas alrededor de una piscina, en el linde de un jardín, una valla de lamas sobre un murete y un cerramiento alto en una calle.
+En las fotos puedes ver porches terminados en casas, terrazas y áticos. Cuéntanos dónde lo quieres y qué medidas tiene el espacio, y te preparamos un presupuesto.
 
-- Tablas verticales o lamas horizontales
-- A la altura y la longitud de tu parcela
-- Para jardines, piscinas y cerramientos
+- A medida del espacio: entrada, terraza, ático o jardín
+- Cubierta de teja o de madera
+- Madera vista, barnizada o pintada
 
 ### Tarimas de madera a medida en Valencia
 
@@ -366,6 +352,20 @@ En la foto, una terraza con tarima de madera bajo una pérgola.
 
 - A medida de la terraza, el patio o el jardín
 - Se puede combinar con una pérgola
+
+### Vallas de madera a medida en Valencia
+
+URL: https://manuel3003.github.io/taller-benac-preview/nueva-ci/carpinteria-a-medida/vallas/
+
+Vallas y cerramientos de madera a medida para jardines, piscinas y parcelas.
+
+Una valla de madera da intimidad y delimita el jardín sin levantar un muro. Las hacemos a medida, de tablas verticales o de lamas horizontales, a la altura que necesites.
+
+En las fotos puedes ver vallas alrededor de una piscina, en el linde de un jardín, una valla de lamas sobre un murete y un cerramiento alto en una calle.
+
+- Tablas verticales o lamas horizontales
+- A la altura y la longitud de tu parcela
+- Para jardines, piscinas y cerramientos
 
 ### Casetas de madera a medida en Valencia
 
@@ -790,21 +790,7 @@ Bikes to get out and explore Valencia from the workshop in Camins al Grau. We ar
 
 URL: https://manuel3003.github.io/taller-benac-preview/nueva-ci/en/carpinteria-a-medida/
 
-Pergolas, porches, fences, decking, garden sheds and more work in wood, made to measure for your home, terrace or garden. Tell us what you need and we will prepare a quote.
-
-### Custom timber porches in Valencia
-
-URL: https://manuel3003.github.io/taller-benac-preview/nueva-ci/en/carpinteria-a-medida/porches/
-
-Timber porches made to measure for your entrance, terrace or garden, with a tiled or timber roof.
-
-A porch gives shade, keeps the rain off and extends the house outwards. We build them to measure, attached to the front of the house or over a terrace: with a tiled or timber roof, the structure on show and the finish that suits your home.
-
-The photos show finished porches on houses, terraces and rooftops. Tell us where you want it and the size of the space, and we will prepare a quote.
-
-- Made to fit the space: entrance, terrace, rooftop or garden
-- Tiled or timber roof
-- Exposed, varnished or painted timber
+Timber pergolas, terraces and porches, and more work made to measure for your home or garden. Tell us about your project and we will prepare a quote.
 
 ### Custom timber pergolas in Valencia
 
@@ -820,19 +806,19 @@ The photos show pergolas on terraces and patios, garden gazebos and a pergola in
 - Gazebos with a tiled or shingle roof
 - For terraces, patios, gardens and public spaces
 
-### Custom timber fences in Valencia
+### Custom timber porches in Valencia
 
-URL: https://manuel3003.github.io/taller-benac-preview/nueva-ci/en/carpinteria-a-medida/vallas/
+URL: https://manuel3003.github.io/taller-benac-preview/nueva-ci/en/carpinteria-a-medida/porches/
 
-Timber fences and enclosures made to measure for gardens, pools and plots.
+Timber porches made to measure for your entrance, terrace or garden, with a tiled or timber roof.
 
-A timber fence gives privacy and marks out the garden without building a wall. We build them to measure, with vertical boards or horizontal slats, at the height you need.
+A porch gives shade, keeps the rain off and extends the house outwards. We build them to measure, attached to the front of the house or over a terrace: with a tiled or timber roof, the structure on show and the finish that suits your home.
 
-The photos show fences around a swimming pool, along the edge of a garden, a slat fence on a low wall and a tall enclosure on a street.
+The photos show finished porches on houses, terraces and rooftops. Tell us where you want it and the size of the space, and we will prepare a quote.
 
-- Vertical boards or horizontal slats
-- At the height and length of your plot
-- For gardens, pools and enclosures
+- Made to fit the space: entrance, terrace, rooftop or garden
+- Tiled or timber roof
+- Exposed, varnished or painted timber
 
 ### Custom timber decking in Valencia
 
@@ -846,6 +832,20 @@ The photo shows a terrace with timber decking under a pergola.
 
 - Made to fit the terrace, patio or garden
 - Can be combined with a pergola
+
+### Custom timber fences in Valencia
+
+URL: https://manuel3003.github.io/taller-benac-preview/nueva-ci/en/carpinteria-a-medida/vallas/
+
+Timber fences and enclosures made to measure for gardens, pools and plots.
+
+A timber fence gives privacy and marks out the garden without building a wall. We build them to measure, with vertical boards or horizontal slats, at the height you need.
+
+The photos show fences around a swimming pool, along the edge of a garden, a slat fence on a low wall and a tall enclosure on a street.
+
+- Vertical boards or horizontal slats
+- At the height and length of your plot
+- For gardens, pools and enclosures
 
 ### Custom timber garden sheds in Valencia
 
