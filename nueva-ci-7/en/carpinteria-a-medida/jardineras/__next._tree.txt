@@ -1,0 +1,7 @@
+:HL["/taller-benac-preview/nueva-ci-7/_next/static/chunks/3_375-q6jnsm9.css","style"]
+:HL["/taller-benac-preview/nueva-ci-7/_next/static/chunks/26znfpjlri4-l.css","style"]
+:HL["/taller-benac-preview/nueva-ci-7/_next/static/media/2aa781f449db21e3-s.p.1pg2nifvadz06.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/taller-benac-preview/nueva-ci-7/_next/static/media/5c285b27cdda1fe8-s.p.2_mbdogr7ni8i.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/taller-benac-preview/nueva-ci-7/_next/static/media/6260001f568fa40d-s.p.0c4siir8-ephk.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/taller-benac-preview/nueva-ci-7/_next/static/media/c3cb240f9c892514-s.p.3z_x6eowsw16y.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"(en)","param":null,"prefetchHints":4144,"slots":{"children":{"name":"en","param":null,"prefetchHints":4160,"slots":{"children":{"name":"carpinteria-a-medida","param":null,"prefetchHints":4192,"slots":{"children":{"name":"trabajo","param":{"type":"d","key":"jardineras","siblings":["2a","2b","2c"]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}}}}}},"staleTime":300,"buildId":"PAsrEBv-xiaU269u5qid6"}
