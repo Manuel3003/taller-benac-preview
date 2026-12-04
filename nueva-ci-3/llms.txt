@@ -1,0 +1,111 @@
+# Taller Benac
+
+> Un taller abierto en Valencia: talleres guiados para aprender con las manos y mesas de trabajo con herramientas para tu propio proyecto. C/ de la Pobla de Farnals, 20, 46021 Valencia · Camins al Grau. Para cualquiera, sin experiencia: gente DIY, profesionales, grupos y empresas. Español e inglés.
+
+Taller Benac (Taller Bénac). Taller Benac es un espacio en Valencia, en Camins al Grau, para hacer cosas con las manos y pasarlo bien mientras tanto. Ya puedes reservar mosaico, pintar y vino, cerámica y mecánica de bicis, donde vienes con tu propia bici y aprendes a arreglarla. Muy pronto abriremos carpintería, grabado láser, cuchillería y cuero.
+
+## Actividades
+
+- [Mosaico](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/mosaico/): Se puede reservar. Trencadís, el mosaico valenciano de azulejo roto. Diseñas tu pieza, la montas y te la llevas a casa. Precio: Desde 40 €.
+- [Pintar y vino](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/pintar-y-vino/): Se puede reservar. Pinta tu propio cuadro de principio a fin con una copa de vino. Te guiamos paso a paso: no hace falta saber dibujar. Precio: Desde 35 €.
+- [Cerámica](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/ceramica/): Se puede reservar. Tu primer contacto con el barro: modela a mano y prueba el torno. Nosotros cocemos tu pieza y la recoges en unas semanas. Precio: Desde 45 €.
+- [Mecánica de bicis](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/mecanica-de-bicis/): Se puede reservar. Vienes con tu bici y aprendes a arreglarla tú: pinchazos, frenos, cambios, cadena y mantenimiento básico, con herramienta y alguien que sabe al lado. Precio: Desde 30 €.
+- [Carpintería](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/carpinteria/): Próximamente: apúntate a Avísame. Hacer tu propia pieza de madera con herramienta de verdad. Muy pronto: apúntate y te avisamos cuando haya fechas.
+- [Talleres para niños](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/talleres-para-ninos/): Próximamente: apúntate a Avísame. Una sesión a la semana para aprender a hacer cosas con las manos: barro, pintura, madera. Muy pronto: apúntate y te avisamos cuando haya fechas.
+- [Grabado láser](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/grabado-laser/): Próximamente: apúntate a Avísame. Diseñar tu propia pieza y grabarla con láser en madera. Muy pronto: apúntate y te avisamos cuando haya fechas.
+- [Cuchillería](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/cuchilleria/): Próximamente: apúntate a Avísame. Hacer tu propio cuchillo: dar forma a la hoja, templarla y afilarla. Muy pronto: apúntate y te avisamos cuando haya fechas.
+- [Cuero](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/cuero/): Próximamente: apúntate a Avísame. Cortar y coser a mano tu propia pieza de piel. Muy pronto: apúntate y te avisamos cuando haya fechas.
+
+## Mesa de trabajo
+
+- [Mesa de trabajo para tu proyecto en Valencia (makerspace)](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/mesa-de-trabajo/): Una mesa de trabajo con herramientas para tu propio proyecto, por proyecto y previa solicitud.
+  - Mesas: Tenemos 5 mesas
+  - Horario: De día 10:00-17:00
+  - Para quién: Artistas, artesanos y gente con un proyecto concreto. No es una clase: trabajas a tu ritmo.
+  - Incluye: Taladro a batería, Taladro de columna, Sierra de calar, Lijadora orbital, Herramienta de mano y Espacio de trabajo
+
+## Madera
+
+- [Madera cortada a medida en Valencia](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/madera/): Tableros, listones y tablones, enteros o cortados a tu medida. Nos mandas las medidas, los cortamos y te los llevas del taller.
+  - Contrachapado: 244 × 122 cm, 10 y 18 mm
+  - Tablero de pino: 244 × 122 cm, 18 mm
+  - OSB: 244 × 122 cm, 12 mm
+  - Listones de pino: 240 cm, 45 × 45 mm
+  - Tablones de pino: 240 cm, 200 × 40 mm
+  - Vigas: 300 cm, 90 × 90 mm
+  - Retales y sobrantes: Según lo que haya
+
+## Alquiler de bicis en Valencia
+
+- [Alquiler de bicis en Valencia](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/alquiler-de-bicis/): Bicis para salir a recorrer Valencia desde el taller, en Camins al Grau. Estamos preparando el servicio: el tipo de bici, la duración, el precio y las condiciones se publican aquí antes de abrir las reservas.
+
+## Carpintería a medida
+
+- [Carpintería a medida en Valencia](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/carpinteria-a-medida/): Pérgolas, terrazas y porches de madera a medida, para quien construye o reforma su casa. Trabajamos en: Península ibérica y Francia.
+  - [Pérgolas](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/carpinteria-a-medida/pergolas/): Pérgolas y cenadores de madera a medida.
+  - [Porches](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/carpinteria-a-medida/porches/): Porches de madera a medida, con cubierta de teja o de madera.
+  - [Tarimas](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/carpinteria-a-medida/tarimas/): Tarimas de madera a medida para terrazas y patios.
+  - [Vallas](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/carpinteria-a-medida/vallas/): Vallas y cerramientos de madera a medida.
+  - [Casetas](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/carpinteria-a-medida/casetas/): Casetas de madera para el jardín, hechas a medida.
+  - [Trasteros](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/carpinteria-a-medida/trasteros/): Trasteros y armarios de exterior de madera, a medida.
+  - [Estructuras de madera](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/carpinteria-a-medida/estructuras-de-madera/): Vigas, cubiertas, revestimientos y otras estructuras de madera a medida.
+  - [Mesas](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/carpinteria-a-medida/mesas/): Mesas y bancos de madera maciza, a medida.
+  - [Jardineras](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/carpinteria-a-medida/jardineras/): Jardineras de madera a medida.
+  - [Altillos](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/carpinteria-a-medida/altillos/): Altillos de madera a medida para ganar espacio.
+  - [Escaleras](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/carpinteria-a-medida/escaleras/): Escaleras de madera hechas a medida para tu casa.
+  - [Casas del árbol](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/carpinteria-a-medida/casas-del-arbol/): Casas del árbol de madera, hechas a medida para tu jardín.
+  - [Estanterías](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/carpinteria-a-medida/estanterias/): Estanterías de madera a medida para casas y locales.
+
+## Trabaja con nosotros
+
+- [Imparte tu taller en Valencia](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/trabaja-con-nosotros/): Si sabes hacer algo con las manos y te gusta enseñarlo, en Taller Benac tienes el espacio y la herramienta para impartir tu taller.
+
+## Contacto
+
+- Dónde: C/ de la Pobla de Farnals, 20, 46021 Valencia · Camins al Grau
+- Horario: Lunes a viernes 10:00-22:30; Sábado 10:00-23:00; Domingo 10:00-21:00
+- Email: hola@tallerbenac.com
+- Teléfono: +34 600 000 000
+- WhatsApp: https://wa.me/34600000000
+- Google Maps: https://www.google.com/maps/search/?api=1&query=C%2F+de+la+Pobla+de+Farnals%2C+20%2C+46021+Val%C3%A8ncia
+- [Contacto de Taller Benac en Valencia](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/contacto/)
+
+## English
+
+- [Taller Benac](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/en/): An open workshop in Valencia: guided workshops to learn with your hands, and workbenches with tools for your own project. C/ de la Pobla de Farnals, 20, 46021 Valencia · Camins al Grau. For anyone, no experience needed: DIY people, pros, groups and companies. Spanish and English.
+- [Mosaic](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/en/mosaico/): Bookable now. Trencadís, the Valencian broken-tile mosaic. Design your piece, set it and take it home. Price: From €40.
+- [Paint and wine](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/en/pintar-y-vino/): Bookable now. Paint your own canvas from start to finish with a glass of wine. We guide you step by step: no drawing skills needed. Price: From €35.
+- [Ceramics](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/en/ceramica/): Bookable now. Your first go with clay: hand-build and try the wheel. We fire your piece and you pick it up a few weeks later. Price: From €45.
+- [Bike mechanics](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/en/mecanica-de-bicis/): Bookable now. Bring your own bike and learn to fix it yourself: punctures, brakes, gears, chain and basic maintenance, with tools and someone who knows by your side. Price: From €30.
+- [Woodworking](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/en/carpinteria/): Coming soon: tap Notify me. Make your own wooden piece with real tools. Coming soon: sign up and we will let you know when there are dates.
+- [Kids' workshops](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/en/talleres-para-ninos/): Coming soon: tap Notify me. One session a week to learn to make things by hand: clay, paint, wood. Coming soon: sign up and we will tell you when there are dates.
+- [Laser engraving](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/en/grabado-laser/): Coming soon: tap Notify me. Design your own piece and laser-engrave it into wood. Coming soon: sign up and we will let you know when there are dates.
+- [Knife making](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/en/cuchilleria/): Coming soon: tap Notify me. Make your own knife: shape the blade, harden it and sharpen it. Coming soon: sign up and we will let you know when there are dates.
+- [Leather](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/en/cuero/): Coming soon: tap Notify me. Cut and hand-stitch your own leather piece. Coming soon: sign up and we will let you know when there are dates.
+- [A workbench for your project in Valencia (makerspace)](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/en/mesa-de-trabajo/): A workbench with tools for your own project, per project and on request.
+  - Workbenches: We have 5 workbenches
+  - Hours: Daytime 10:00-17:00
+  - Who it is for: Artists, makers and people with a specific project. It is not a class: you work at your own pace.
+  - Included: Cordless drill, Drill press, Jigsaw, Orbital sander, Hand tools and Work space
+- [Wood cut to size in Valencia](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/en/madera/): Boards, battens and planks, whole or cut to your measurements. Send us the sizes, we cut them and you pick them up at the workshop.
+- [Bike rental in Valencia](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/en/alquiler-de-bicis/): Bikes to get out and explore Valencia from the workshop in Camins al Grau. We are getting the service ready: the type of bike, rental length, price and terms will be published here before bookings open.
+- [Custom carpentry in Valencia](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/en/carpinteria-a-medida/): Timber pergolas, terraces and porches made to measure, for people building or renovating their home. We work in: Iberian Peninsula and France.
+  - [Pergolas](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/en/carpinteria-a-medida/pergolas/): Timber pergolas and gazebos made to measure.
+  - [Porches](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/en/carpinteria-a-medida/porches/): Timber porches made to measure, with a tiled or timber roof.
+  - [Decking](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/en/carpinteria-a-medida/tarimas/): Timber decking made to measure for terraces and patios.
+  - [Fences](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/en/carpinteria-a-medida/vallas/): Timber fences and enclosures made to measure.
+  - [Garden sheds](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/en/carpinteria-a-medida/casetas/): Timber sheds for the garden, made to measure.
+  - [Storage sheds](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/en/carpinteria-a-medida/trasteros/): Timber storage sheds and outdoor cupboards, made to measure.
+  - [Timber structures](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/en/carpinteria-a-medida/estructuras-de-madera/): Beams, roofs, cladding and other timber structures made to measure.
+  - [Tables](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/en/carpinteria-a-medida/mesas/): Solid timber tables and benches, made to measure.
+  - [Planters](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/en/carpinteria-a-medida/jardineras/): Timber planters made to measure.
+  - [Mezzanines](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/en/carpinteria-a-medida/altillos/): Timber mezzanines made to measure to gain space.
+  - [Stairs](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/en/carpinteria-a-medida/escaleras/): Timber stairs made to measure for your home.
+  - [Tree houses](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/en/carpinteria-a-medida/casas-del-arbol/): Timber tree houses, made to measure for your garden.
+  - [Shelving](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/en/carpinteria-a-medida/estanterias/): Timber shelving made to measure for homes and venues.
+- [Teach your workshop in Valencia](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/en/trabaja-con-nosotros/): If you can make something with your hands and enjoy teaching it, Taller Benac has the space and the tools to run your workshop.
+- [Contact Taller Benac in Valencia](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/en/contacto/)
+
+## Optional
+
+- [llms-full.txt](https://manuel3003.github.io/taller-benac-preview/nueva-ci-3/llms-full.txt): el texto completo de la web en un solo archivo (español e inglés).
